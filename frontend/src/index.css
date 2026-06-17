@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbar for modern looks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2A45;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2A3B5E;
+}
+
+/* Glassmorphism utility */
+.glass-card {
+  background: rgba(21, 29, 48, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-green {
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.2);
+}
+
+.glow-yellow {
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.2);
+}
+
+.glow-orange {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.2);
+}
+
+.glow-red {
+  box-shadow: 0 0 25px rgba(220, 38, 38, 0.3);
+}
