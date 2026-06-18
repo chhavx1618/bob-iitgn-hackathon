@@ -51,10 +51,8 @@ Create a virtual environment, install requirements, and start the development se
 python3 -m venv venv
 source venv/bin/activate
 pip install -r backend/requirements.txt
-uvicorn backend.main:app --reload --port 8000
+uvicorn backend.main:app --reload --port 8001
 ```
-
-*The backend API documentation will be available at [http://localhost:8000/docs](http://localhost:8000/docs).*
 
 ### 2. Run the Frontend (Vite + React)
 
